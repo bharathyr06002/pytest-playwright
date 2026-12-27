@@ -1,0 +1,16 @@
+# Virtual environment & caches
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Test logs & Playwright artifacts
+logs/
+test-results/
+playwright-report/
+
+# Local editor & AI assistant folders
+.vscode/
+.claude/
+.cursor/
+
