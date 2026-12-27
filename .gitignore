@@ -9,6 +9,7 @@ logs/
 test-results/
 playwright-report/
 
+
 # Local editor & AI assistant folders
 .vscode/
 .claude/
