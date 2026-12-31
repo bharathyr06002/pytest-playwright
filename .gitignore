@@ -3,11 +3,13 @@
 .pytest_cache/
 __pycache__/
 *.py[cod]
+.auth_cache/
 
 # Test logs & Playwright artifacts
 logs/
 test-results/
 playwright-report/
+
 
 # Local editor & AI assistant folders
 .vscode/
